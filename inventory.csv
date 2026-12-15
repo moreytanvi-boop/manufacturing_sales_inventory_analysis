@@ -1,0 +1,11 @@
+﻿product_id,product_name,stock,reorder_level,stock_status
+P101,steel rod,100,50,Available
+P102,iron sheet,30,40,low stock
+P103,metal pipe,80,30,Available
+P104,steel plate,20,35,low stock
+P105,metal bolt,200,100,Available
+P106,metal nut,40,60,low stock
+P107,steel wire,90,40,Available
+P108,metal frame,15,20,low stock
+P109,steel box,50,25,Available
+P110,metal handle,120,50,Available

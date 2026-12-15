@@ -1,0 +1,12 @@
+﻿Product_Id,Product_Name,Category,Price
+,,,
+P101,steel rod,raw material,500
+P102,iron sheet,raw material,800
+P103,metal pipe,hardware,650
+P104,steel plate,hardware,900
+P105,metal bolt,fasteners,50
+P106,metal nut,fasteners,30
+P107,steel wire,raw material,400
+P108,metal frame,components,1200
+P109,steel box,components,1500
+P110,metal handle,hardware,200
